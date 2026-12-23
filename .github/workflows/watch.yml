@@ -1,7 +1,8 @@
 name: Watch NU Notices
+
 on:
   schedule:
-    - cron: "*/15 * * * *
+    - cron: "*/15 * * * *"
   workflow_dispatch:
 
 permissions:
