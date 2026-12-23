@@ -17,6 +17,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install beautifulsoup4 && python check_nu.py
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
       - run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
